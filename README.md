@@ -20,6 +20,7 @@
 | [mikrotik-mcp](https://github.com/jeff-nasseri/mikrotik-mcp) | MCP Tools | RouterOS AI interface | [mikrotik-mcp.com](https://mikrotik-mcp.com) |
 | [revolut-mcp](https://github.com/jeff-nasseri/revolut-mcp) | MCP Tools | Revolut Open Banking AI interface | [docs](https://jeff-nasseri.github.io/revolut-mcp/) |
 | [routeros-skills](https://github.com/wiresage/routeros-skills) | Agent Skills | Skills that teach AI agents to work with MikroTik RouterOS | [mikrotik-mcp.com](https://mikrotik-mcp.com) |
+| [SageBox](https://github.com/wiresage/sagebox) | Network Management / Web App | Manage MikroTik RouterOS from your browser, with an AI assistant built in | [wiresage.dev](https://wiresage.dev) |
 | [Agelo](https://github.com/Agelo-Platform) | Project Management with AI Agents | AI-Native Developer Tooling / Project Management | [agelo.app](https://agelo.app) |
 | [Thalamus](https://github.com/jeff-nasseri/Thalamus) | AI Agents / IoT | Cluster of AI agents providing IoT access across nodes | - |
 | [Capitrack](https://github.com/jeff-nasseri/Capitrack) | FinTech / Personal WealthTech | Personal wealth &amp; portfolio tracking | [capitrack.dev](https://capitrack.dev) |
